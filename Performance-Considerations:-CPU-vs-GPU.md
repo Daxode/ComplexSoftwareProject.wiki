@@ -1,0 +1,1 @@
+Feeling lazy, might explain later... But CPU easy to use, and powerful threads, GPU bunch o' threads, not that powerfull, but bunch meaning some stuff can be WAY quicker.. Tho getting ram from cpu to gpu is difficult and requires use of buffers, and not only that, but it also takes a damnn long time to get stuff back to the cpu ram..
