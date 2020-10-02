@@ -15,6 +15,12 @@ to restore wasted planets through automation.
   * [Vertex](https://github.com/Daxode/ComplexSoftwareProject/wiki/Shaders%3A-Vertex)
   * [Fragment](https://github.com/Daxode/ComplexSoftwareProject/wiki/Shaders%3A-Fragment)
   * [Compute](https://github.com/Daxode/ComplexSoftwareProject/wiki/Shaders%3A-Compute)
+* [Performance Considerations](https://github.com/Daxode/ComplexSoftwareProject/wiki/Performance-Considerations)
+  * [Collision Generation](https://github.com/Daxode/ComplexSoftwareProject/wiki/Performance-Considerations%3A-Collision-Generation)
+  * [Octa-trees](https://github.com/Daxode/ComplexSoftwareProject/wiki/Performance-Considerations%3A-Octa\-trees)
+  * [Near field updating](https://github.com/Daxode/ComplexSoftwareProject/wiki/Performance-Considerations%3A-Near-field-updating)
+  * [CPU vs GPU](https://github.com/Daxode/ComplexSoftwareProject/wiki/Performance-Considerations%3A-CPU-vs-GPU)
+
 
 ***
 
