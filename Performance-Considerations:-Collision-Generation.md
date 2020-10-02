@@ -1,0 +1,1 @@
+The physics loop, loops 50 times a second, and we only try to store the updates to collision meshes of chunks we have updated.. Meaning no GPU ram to CPU ram conversion unless abseloutly neseccary! - Further explaination once implemented..
