@@ -15,3 +15,15 @@ to restore wasted planets through automation.
 </table>
 
 ## Table of Contents
+* <img src="https://github.com/Daxode/ComplexSoftwareProject/blob/master/daxodelogo.png" width=12 height=12/> [Home](https://github.com/Daxode/ComplexSoftwareProject/wiki/Home) 
+* [Installation](https://github.com/Daxode/ComplexSoftwareProject/wiki/Installation)
+* [Window Creation](https://github.com/Daxode/ComplexSoftwareProject/wiki/Window-Creation)
+  * [Render Pipelines and Panda3D](https://github.com/Daxode/ComplexSoftwareProject/wiki/Window-Creation%3A-Render-Pipelines-and-Panda3D)
+  * [Instancing](https://github.com/Daxode/ComplexSoftwareProject/wiki/Window-Creation%3A-Instancing)
+* [Planet Former](https://github.com/Daxode/ComplexSoftwareProject/wiki/Planet-Former)
+  * [Cube Marching](https://github.com/Daxode/ComplexSoftwareProject/wiki/Planet-Former%3A-Cube-Marching)
+  * [Noise Field](https://github.com/Daxode/ComplexSoftwareProject/wiki/Planet-Former%3A-Noise-Field)
+* [Shaders](https://github.com/Daxode/ComplexSoftwareProject/wiki/Shaders)
+  * [Vertex](https://github.com/Daxode/ComplexSoftwareProject/wiki/Shaders%3A-Vertex)
+  * [Fragment](https://github.com/Daxode/ComplexSoftwareProject/wiki/Shaders%3A-Fragment)
+  * [Compute](https://github.com/Daxode/ComplexSoftwareProject/wiki/Shaders%3A-Compute)
