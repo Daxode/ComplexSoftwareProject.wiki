@@ -1,7 +1,8 @@
 # How to
-Welp not yet.. Plan is to make it just a binary to be installed.. But me setuptools is no working REEEE
+Easy way of installing is just by going in and downloading the windows executable:
+https://github.com/Daxode/ComplexSoftwareProject/releases
 
-But for now you should be able to just clone the rep, and run:
+But if you wanna run the project you should be able to just clone the rep, and run:
 ```python
 pip install requirements.txt
 ```
